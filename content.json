@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-28T16:26:29Z",
+ "updated": "2026-11-28T23:22:41Z",
  "sections": [
   {
    "id": "news",
@@ -698,7 +698,7 @@
       "pt": "D-pad: Down, Up, Left, Up, Up, Up, Up, Up, Down, Down. Desativa Troféus/Conquistas e o salvamento durante a sessão."
      },
      "platform": "all",
-     "confidence": 3,
+     "confidence": 6,
      "sources": [
       {
        "url": "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/",
@@ -711,6 +711,18 @@
       {
        "url": "https://www.rockpapershotgun.com/gta-6-cheats-list",
        "title": "GTA 6 Cheats: All Cheat Codes And How To Unlock Them | Rock Paper Shotgun"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      },
+      {
+       "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-cheats",
+       "title": "GTA 6 Cheat Codes for PS5 and Xbox Series X|S - GTA Boss"
       }
      ],
      "added": "2026-11-19T04:16:55Z",
@@ -735,7 +747,7 @@
       "id": "D-pad: Up, Right, Down, Left, Up, Left, Down, Right. Menonaktifkan Trofi/Pencapaian dan penyimpanan selama sesi."
      },
      "platform": "all",
-     "confidence": 4,
+     "confidence": 6,
      "sources": [
       {
        "url": "https://www.eurogamer.net/all-gta-6-cheats",
@@ -752,6 +764,18 @@
       {
        "url": "https://www.rockpapershotgun.com/gta-6-cheats-list",
        "title": "GTA 6 Cheats: All Cheat Codes And How To Unlock Them | Rock Paper Shotgun"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      },
+      {
+       "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-cheats",
+       "title": "GTA 6 Cheat Codes for PS5 and Xbox Series X|S - GTA Boss"
       }
      ],
      "added": "2026-11-19T04:16:55Z",
@@ -776,8 +800,57 @@
       "id": "Buka dengan menghabiskan $2,500 untuk alkohol. Membuat kamu dan pasanganmu mabuk."
      },
      "platform": "all",
-     "confidence": 2,
+     "confidence": 5,
      "sources": [
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      },
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-cheats",
+       "title": "GTA 6 Cheat Codes for PS5 and Xbox Series X|S - GTA Boss"
+      },
+      {
+       "url": "https://www.rockpapershotgun.com/gta-6-cheats-list",
+       "title": "How to unlock all Cheat Codes in GTA 6 | Rock Paper Shotgun"
+      }
+     ],
+     "added": "2026-11-21T12:07:01Z",
+     "input": "UP, LEFT, RIGHT, UP, UP, LEFT, RIGHT, UP, LEFT, RIGHT"
+    },
+    {
+     "id": "cheat-840d7f3178",
+     "title": {
+      "en": "No fall damage",
+      "pt": "Sem dano de queda",
+      "es": "Sin daño por caída",
+      "tr": "Düşme hasarı yok",
+      "ru": "Без урона от падения",
+      "id": "Tanpa kerusakan jatuh"
+     },
+     "body": {
+      "en": "Unlock: survive a freefall from 40 feet 20 times. You are immune to fall damage.",
+      "pt": "Desbloqueio: sobreviva a 20 quedas livres de 40 pés. Você fica imune a dano de queda.",
+      "es": "Desbloqueo: sobrevive a 20 caídas libres desde 40 pies. Eres inmune al daño por caída.",
+      "tr": "Açma: 40 fit yükseklikten 20 serbest düşüşten sağ çık. Düşme hasarına karşı bağışık olursun.",
+      "ru": "Открытие: переживите 20 свободных падений с высоты 40 футов. Вы невосприимчивы к урону от падения.",
+      "id": "Buka: bertahan dari 20 jatuh bebas dari 40 kaki. Anda kebal terhadap kerusakan jatuh."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
       {
        "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
        "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
@@ -787,8 +860,45 @@
        "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
       }
      ],
-     "added": "2026-11-21T12:07:01Z",
-     "input": "UP, LEFT, RIGHT, UP, UP, LEFT, RIGHT, UP, LEFT, RIGHT"
+     "added": "2026-11-28T23:22:41Z",
+     "input": "DOWN, UP, UP, UP, UP, UP, UP, UP, DOWN"
+    },
+    {
+     "id": "cheat-faf8d45774",
+     "title": {
+      "en": "Parachute",
+      "pt": "Paraquedas",
+      "es": "Paracaídas",
+      "tr": "Paraşüt",
+      "ru": "Парашют",
+      "id": "Parasut"
+     },
+     "body": {
+      "en": "Unlock: complete 50 skydives or base jumps from 300 feet or higher. Adds a parachute to your loadout.",
+      "pt": "Desbloqueio: complete 50 saltos de paraquedas ou base jumps de 300 pés ou mais. Adiciona um paraquedas ao seu arsenal.",
+      "es": "Desbloqueo: completa 50 saltos en paracaídas o base jumps desde 300 pies o más. Añade un paracaídas a tu arsenal.",
+      "tr": "Açma: 300 fit veya daha yüksekten 50 paraşüt veya base jump tamamla. Envanterine bir paraşüt ekler.",
+      "ru": "Открытие: совершите 50 прыжков с парашютом или base-прыжков с высоты 300 футов и выше. Добавляет парашют в ваш арсенал.",
+      "id": "Buka: selesaikan 50 lompatan parasut atau base jump dari 300 kaki atau lebih tinggi. Menambahkan parasut ke perlengkapan Anda."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "RIGHT, UP, LEFT, UP, RIGHT, UP, LEFT, UP, RIGHT"
     },
     {
      "id": "cheat-d8083f4e33",
@@ -809,7 +919,7 @@
       "id": "Buka: kehilangan tingkat buronan 3 bintang sebanyak 50 kali. Menaikkan tingkat buronanmu."
      },
      "platform": "all",
-     "confidence": 2,
+     "confidence": 5,
      "sources": [
       {
        "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
@@ -818,6 +928,18 @@
       {
        "url": "https://gtaboom.com/gta-6-cheats-9nd6",
        "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      },
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-cheats",
+       "title": "GTA 6 Cheat Codes for PS5 and Xbox Series X|S - GTA Boss"
+      },
+      {
+       "url": "https://www.rockpapershotgun.com/gta-6-cheats-list",
+       "title": "How to unlock all Cheat Codes in GTA 6 | Rock Paper Shotgun"
       }
      ],
      "added": "2026-11-20T18:31:58Z",
@@ -842,7 +964,7 @@
       "id": "D-pad: Down, Up, Up, Down, Up, Down, Up, Down, Up, Right. Menonaktifkan Trofi/Pencapaian dan penyimpanan selama sesi."
      },
      "platform": "all",
-     "confidence": 4,
+     "confidence": 6,
      "sources": [
       {
        "url": "https://www.eurogamer.net/all-gta-6-cheats",
@@ -859,10 +981,59 @@
       {
        "url": "https://www.rockpapershotgun.com/gta-6-cheats-list",
        "title": "GTA 6 Cheats: All Cheat Codes And How To Unlock Them | Rock Paper Shotgun"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      },
+      {
+       "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-cheats",
+       "title": "GTA 6 Cheat Codes for PS5 and Xbox Series X|S - GTA Boss"
       }
      ],
      "added": "2026-11-19T04:16:55Z",
      "input": "DOWN, UP, UP, DOWN, UP, DOWN, UP, DOWN, UP, RIGHT"
+    },
+    {
+     "id": "cheat-2066bf69aa",
+     "title": {
+      "en": "All explosive weapons",
+      "pt": "Todas as armas explosivas",
+      "es": "Todas las armas explosivas",
+      "tr": "Tüm patlayıcı silahlar",
+      "ru": "Всё взрывное оружие",
+      "id": "Semua senjata peledak"
+     },
+     "body": {
+      "en": "Unlock: throw 100 grenades. Adds every explosive weapon to your loadout with full ammo.",
+      "pt": "Desbloqueio: arremesse 100 granadas. Adiciona todas as armas explosivas ao seu arsenal com munição cheia.",
+      "es": "Desbloqueo: lanza 100 granadas. Añade todas las armas explosivas a tu arsenal con munición completa.",
+      "tr": "Açma: 100 el bombası fırlat. Tüm patlayıcı silahları tam cephaneyle envanterine ekler.",
+      "ru": "Открытие: метните 100 гранат. Добавляет всё взрывное оружие в ваш арсенал с полным боезапасом.",
+      "id": "Buka: lempar 100 granat. Menambahkan semua senjata peledak ke perlengkapan Anda dengan amunisi penuh."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "RIGHT, UP, LEFT, UP, RIGHT, UP, LEFT, UP, LEFT"
     },
     {
      "id": "cheat-e67b2faa0a",
@@ -883,7 +1054,7 @@
       "id": "Buka: selesaikan cerita utama. Peluru dan serangan jarak dekat melemparkan target saat terkena."
      },
      "platform": "all",
-     "confidence": 2,
+     "confidence": 5,
      "sources": [
       {
        "url": "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/",
@@ -892,6 +1063,18 @@
       {
        "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
        "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      },
+      {
+       "url": "https://www.rockpapershotgun.com/gta-6-cheats-list",
+       "title": "How to unlock all Cheat Codes in GTA 6 | Rock Paper Shotgun"
       }
      ],
      "added": "2026-11-19T15:21:28Z",
@@ -916,7 +1099,7 @@
       "id": "Buka: kenai 20 musuh dengan damage ledakan. Bola olahraga meledak saat terkena."
      },
      "platform": "all",
-     "confidence": 2,
+     "confidence": 5,
      "sources": [
       {
        "url": "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/",
@@ -925,10 +1108,130 @@
       {
        "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
        "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      },
+      {
+       "url": "https://www.rockpapershotgun.com/gta-6-cheats-list",
+       "title": "How to unlock all Cheat Codes in GTA 6 | Rock Paper Shotgun"
       }
      ],
      "added": "2026-11-19T15:21:28Z",
      "input": "DOWN, UP, LEFT, LEFT, RIGHT, DOWN, DOWN, UP, RIGHT"
+    },
+    {
+     "id": "cheat-cd292f7ce9",
+     "title": {
+      "en": "Explosive shotgun",
+      "pt": "Espingarda explosiva",
+      "es": "Escopeta explosiva",
+      "tr": "Patlayıcı pompalı tüfek",
+      "ru": "Взрывной дробовик",
+      "id": "Shotgun peledak"
+     },
+     "body": {
+      "en": "⚠ Unverified: fan sites only, may not work. Unlock: hit 100 enemies with explosive damage. Gives a Mason & Keen Shortstraw firing explosive rounds.",
+      "pt": "⚠ Não verificado: só em sites de fãs, pode não funcionar. Desbloqueio: atinja 100 inimigos com dano explosivo. Concede uma Mason & Keen Shortstraw que dispara munição explosiva.",
+      "es": "⚠ Sin verificar: solo en webs de fans, puede no funcionar. Desbloqueo: alcanza a 100 enemigos con daño explosivo. Te da una Mason & Keen Shortstraw que dispara munición explosiva.",
+      "tr": "⚠ Doğrulanmadı: yalnızca hayran sitelerinde var, çalışmayabilir. Açma: patlayıcı hasarla 100 düşman vur. Patlayıcı mermi ateşleyen bir Mason & Keen Shortstraw verir.",
+      "ru": "⚠ Не проверен: есть только на фан-сайтах, может не сработать. Открытие: поразите 100 врагов взрывным уроном. Выдаёт Mason & Keen Shortstraw, стреляющий взрывными патронами.",
+      "id": "⚠ Belum diverifikasi: hanya di situs fan, mungkin tidak berfungsi. Buka: kenai 100 musuh dengan kerusakan peledak. Memberi Mason & Keen Shortstraw yang menembakkan peluru peledak."
+     },
+     "platform": "all",
+     "confidence": 0,
+     "sources": [
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "DOWN, UP, RIGHT, DOWN, LEFT, DOWN, UP, RIGHT, DOWN, LEFT",
+     "unverified": true
+    },
+    {
+     "id": "cheat-34de593dea",
+     "title": {
+      "en": "Hauners H-AT launcher",
+      "pt": "Lança-foguetes Hauners H-AT",
+      "es": "Lanzador Hauners H-AT",
+      "tr": "Hauners H-AT fırlatıcı",
+      "ru": "Гранатомёт Hauners H-AT",
+      "id": "Peluncur Hauners H-AT"
+     },
+     "body": {
+      "en": "Unlock: blow up 100 vehicles. Adds a Hauners H-AT to your loadout.",
+      "pt": "Desbloqueio: destrua 100 veículos. Adiciona um Hauners H-AT ao seu arsenal.",
+      "es": "Desbloqueo: vuela 100 vehículos. Añade un Hauners H-AT a tu arsenal.",
+      "tr": "Açma: 100 araç patlat. Envanterine bir Hauners H-AT ekler.",
+      "ru": "Открытие: взорвите 100 транспортных средств. Добавляет Hauners H-AT в ваш арсенал.",
+      "id": "Buka: ledakkan 100 kendaraan. Menambahkan Hauners H-AT ke perlengkapan Anda."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "RIGHT, UP, LEFT, UP, RIGHT, UP, LEFT, UP, UP"
+    },
+    {
+     "id": "cheat-5c070a3ce8",
+     "title": {
+      "en": "Incendiary ammo",
+      "pt": "Munição incendiária",
+      "es": "Munición incendiaria",
+      "tr": "Yakıcı mühimmat",
+      "ru": "Зажигательные патроны",
+      "id": "Amunisi pembakar"
+     },
+     "body": {
+      "en": "Unlock: burn 100 enemies with fire damage. All ammo sets targets on fire.",
+      "pt": "Desbloqueio: queime 100 inimigos com dano de fogo. Toda munição põe os alvos em chamas.",
+      "es": "Desbloqueo: quema a 100 enemigos con daño de fuego. Toda la munición prende fuego a los objetivos.",
+      "tr": "Açma: 100 düşmanı ateş hasarıyla yak. Tüm mermiler hedefleri ateşe verir.",
+      "ru": "Открытие: подожгите 100 врагов огнём. Все патроны поджигают цели.",
+      "id": "Buka: bakar 100 musuh dengan kerusakan api. Semua amunisi membakar target."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "DOWN, UP, RIGHT, DOWN, LEFT, DOWN, UP, RIGHT, DOWN, DOWN"
     },
     {
      "id": "cheat-c4e3b8dfbd",
@@ -949,7 +1252,7 @@
       "id": "Buka dengan memenangkan 25 medali perak atau lebih tinggi di Shooting Ranges. Amunisimu tidak akan pernah habis."
      },
      "platform": "all",
-     "confidence": 3,
+     "confidence": 6,
      "sources": [
       {
        "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
@@ -962,6 +1265,18 @@
       {
        "url": "https://www.rockpapershotgun.com/gta-6-cheats-list",
        "title": "GTA 6 Cheats: All Cheat Codes And How To Unlock Them | Rock Paper Shotgun"
+      },
+      {
+       "url": "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/",
+       "title": "All GTA 6 Cheats & How to Unlock Them"
+      },
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-cheats",
+       "title": "GTA 6 Cheat Codes for PS5 and Xbox Series X|S - GTA Boss"
       }
      ],
      "added": "2026-11-20T18:31:58Z",
@@ -986,7 +1301,7 @@
       "ru": "Открывается за 25 бронзовых медалей и выше в Shooting Ranges. Пополняет боеприпасы всех ваших видов оружия."
      },
      "platform": "all",
-     "confidence": 3,
+     "confidence": 6,
      "sources": [
       {
        "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
@@ -999,6 +1314,18 @@
       {
        "url": "https://www.rockpapershotgun.com/gta-6-cheats-list",
        "title": "GTA 6 Cheats: All Cheat Codes And How To Unlock Them | Rock Paper Shotgun"
+      },
+      {
+       "url": "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/",
+       "title": "All GTA 6 Cheats & How to Unlock Them"
+      },
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-cheats",
+       "title": "GTA 6 Cheat Codes for PS5 and Xbox Series X|S - GTA Boss"
       }
      ],
      "added": "2026-11-19T04:16:55Z",
@@ -1023,7 +1350,7 @@
       "id": "Buka: menangkan 25 medali emas di shooting range. Amunisi tidak pernah habis dan kamu tidak perlu reload."
      },
      "platform": "all",
-     "confidence": 2,
+     "confidence": 5,
      "sources": [
       {
        "url": "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/",
@@ -1032,10 +1359,244 @@
       {
        "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
        "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      },
+      {
+       "url": "https://www.rockpapershotgun.com/gta-6-cheats-list",
+       "title": "How to unlock all Cheat Codes in GTA 6 | Rock Paper Shotgun"
       }
      ],
      "added": "2026-11-19T15:21:28Z",
      "input": "DOWN, UP, RIGHT, DOWN, LEFT, LEFT, UP, DOWN, DOWN, UP"
+    },
+    {
+     "id": "cheat-91887ea89a",
+     "title": {
+      "en": "Spawn '65 Vapid Dominator",
+      "pt": "Invocar '65 Vapid Dominator",
+      "es": "Generar '65 Vapid Dominator",
+      "tr": "'65 Vapid Dominator çağır",
+      "ru": "Призыв '65 Vapid Dominator",
+      "id": "Munculkan '65 Vapid Dominator"
+     },
+     "body": {
+      "en": "Unlock: complete all Fitness challenges.",
+      "pt": "Desbloqueio: complete todos os desafios de Fitness.",
+      "es": "Desbloqueo: completa todos los desafíos de Fitness.",
+      "tr": "Açma: tüm Fitness görevlerini tamamla.",
+      "ru": "Открытие: выполните все испытания «Фитнес».",
+      "id": "Buka: selesaikan semua tantangan Kebugaran."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "LEFT, UP, RIGHT, DOWN, LEFT, RIGHT, LEFT, RIGHT"
+    },
+    {
+     "id": "cheat-042147496b",
+     "title": {
+      "en": "Spawn Airboat 09",
+      "pt": "Invocar Airboat 09",
+      "es": "Generar Airboat 09",
+      "tr": "Airboat 09 çağır",
+      "ru": "Призыв Airboat 09",
+      "id": "Munculkan Airboat 09"
+     },
+     "body": {
+      "en": "Unlock: complete 5 Survival challenges.",
+      "pt": "Desbloqueio: complete 5 desafios de Sobrevivência.",
+      "es": "Desbloqueo: completa 5 desafíos de Supervivencia.",
+      "tr": "Açma: 5 Survival görevini tamamla.",
+      "ru": "Открытие: выполните 5 испытаний «Выживание».",
+      "id": "Buka: selesaikan 5 tantangan Survival."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "LEFT, UP, RIGHT, DOWN, LEFT, DOWN, UP, RIGHT"
+    },
+    {
+     "id": "cheat-73ec548a9e",
+     "title": {
+      "en": "Spawn Bravado Banshee",
+      "pt": "Invocar Bravado Banshee",
+      "es": "Generar Bravado Banshee",
+      "tr": "Bravado Banshee çağır",
+      "ru": "Призыв Bravado Banshee",
+      "id": "Munculkan Bravado Banshee"
+     },
+     "body": {
+      "en": "Unlock: complete all Combat challenges.",
+      "pt": "Desbloqueio: complete todos os desafios de Combate.",
+      "es": "Desbloqueo: completa todos los desafíos de Combate.",
+      "tr": "Açma: tüm Combat görevlerini tamamla.",
+      "ru": "Открытие: выполните все испытания «Бой».",
+      "id": "Buka: selesaikan semua tantangan Tempur."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "LEFT, UP, RIGHT, DOWN, LEFT, RIGHT, UP, LEFT"
+    },
+    {
+     "id": "cheat-423918ce06",
+     "title": {
+      "en": "Spawn Brimstone Golfer",
+      "pt": "Gerar Brimstone Golfer",
+      "es": "Generar Brimstone Golfer",
+      "tr": "Brimstone Golfer Çağır",
+      "ru": "Призвать Brimstone Golfer",
+      "id": "Munculkan Brimstone Golfer"
+     },
+     "body": {
+      "en": "Unlock: complete all Sports challenges.",
+      "pt": "Desbloqueio: complete todos os desafios de Esportes.",
+      "es": "Desbloqueo: completa todos los desafíos de Deportes.",
+      "tr": "Kilit açma: tüm Spor meydan okumalarını tamamla.",
+      "ru": "Открытие: выполните все задачи в категории «Спорт».",
+      "id": "Buka: selesaikan semua tantangan Sports."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "LEFT, UP, RIGHT, DOWN, LEFT, RIGHT, UP, DOWN"
+    },
+    {
+     "id": "cheat-75bf1e7719",
+     "title": {
+      "en": "Spawn Hauners P-996 Lazer",
+      "pt": "Gerar Hauners P-996 Lazer",
+      "es": "Generar Hauners P-996 Lazer",
+      "tr": "Hauners P-996 Lazer Çağır",
+      "ru": "Призвать Hauners P-996 Lazer",
+      "id": "Munculkan Hauners P-996 Lazer"
+     },
+     "body": {
+      "en": "Unlock: complete all challenges.",
+      "pt": "Desbloqueio: complete todos os desafios.",
+      "es": "Desbloqueo: completa todos los desafíos.",
+      "tr": "Kilit açma: tüm meydan okumaları tamamla.",
+      "ru": "Открытие: выполните все задачи.",
+      "id": "Buka: selesaikan semua tantangan."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "LEFT, UP, RIGHT, DOWN, LEFT, UP, UP, DOWN"
+    },
+    {
+     "id": "cheat-c4f43374fa",
+     "title": {
+      "en": "Spawn Hauners Rhino Tank",
+      "pt": "Gerar Hauners Rhino Tank",
+      "es": "Generar Hauners Rhino Tank",
+      "tr": "Hauners Rhino Tank Çağır",
+      "ru": "Призвать Hauners Rhino Tank",
+      "id": "Munculkan Hauners Rhino Tank"
+     },
+     "body": {
+      "en": "Unlock: complete all Survival challenges.",
+      "pt": "Desbloqueio: complete todos os desafios de Sobrevivência.",
+      "es": "Desbloqueo: completa todos los desafíos de Supervivencia.",
+      "tr": "Kilit açma: tüm Hayatta Kalma meydan okumalarını tamamla.",
+      "ru": "Открытие: выполните все задачи в категории «Выживание».",
+      "id": "Buka: selesaikan semua tantangan Survival."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "LEFT, UP, RIGHT, DOWN, LEFT, RIGHT, LEFT, UP"
     },
     {
      "id": "cheat-cc7c78aa23",
@@ -1056,7 +1617,7 @@
       "id": "Buka: temukan HVY Bulldozer di menu Progress."
      },
      "platform": "all",
-     "confidence": 2,
+     "confidence": 6,
      "sources": [
       {
        "url": "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/",
@@ -1065,10 +1626,137 @@
       {
        "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
        "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      },
+      {
+       "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-cheats",
+       "title": "GTA 6 Cheat Codes for PS5 and Xbox Series X|S - GTA Boss"
+      },
+      {
+       "url": "https://www.rockpapershotgun.com/gta-6-cheats-list",
+       "title": "How to unlock all Cheat Codes in GTA 6 | Rock Paper Shotgun"
       }
      ],
      "added": "2026-11-19T15:21:28Z",
      "input": "LEFT, UP, RIGHT, DOWN, LEFT, RIGHT, RIGHT, DOWN"
+    },
+    {
+     "id": "cheat-dd4afb8be8",
+     "title": {
+      "en": "Spawn Inflatable Flamingo",
+      "pt": "Gerar Flamingo Inflável",
+      "es": "Generar Flamenco Hinchable",
+      "tr": "Şişme Flamingo Çağır",
+      "ru": "Призвать Inflatable Flamingo",
+      "id": "Munculkan Inflatable Flamingo"
+     },
+     "body": {
+      "en": "Unlock: destroy 50 cocaine flamingos.",
+      "pt": "Desbloqueio: destrua 50 flamingos de cocaína.",
+      "es": "Desbloqueo: destruye 50 flamencos de cocaína.",
+      "tr": "Kilit açma: 50 kokain flamingosunu yok et.",
+      "ru": "Открытие: уничтожьте 50 кокаиновых фламинго.",
+      "id": "Buka: hancurkan 50 flamingo kokain."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "LEFT, UP, RIGHT, DOWN, LEFT, DOWN, UP, DOWN"
+    },
+    {
+     "id": "cheat-3396ee6f32",
+     "title": {
+      "en": "Spawn Interstate Ambulance",
+      "pt": "Gerar Interstate Ambulance",
+      "es": "Generar Interstate Ambulance",
+      "tr": "Interstate Ambulance Çağır",
+      "ru": "Призвать Interstate Ambulance",
+      "id": "Munculkan Interstate Ambulance"
+     },
+     "body": {
+      "en": "Unlock: discover the Interstate Ambulance in the Progress menu.",
+      "pt": "Desbloqueio: descubra a Interstate Ambulance no menu Progresso.",
+      "es": "Desbloqueo: descubre la Interstate Ambulance en el menú Progreso.",
+      "tr": "Kilit açma: Progress menüsünde Interstate Ambulance'ı keşfet.",
+      "ru": "Открытие: найдите Interstate Ambulance в меню «Прогресс».",
+      "id": "Buka: temukan Interstate Ambulance di menu Progress."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "LEFT, UP, RIGHT, DOWN, LEFT, RIGHT, RIGHT, RIGHT"
+    },
+    {
+     "id": "cheat-e6041ead53",
+     "title": {
+      "en": "Spawn Lapwing Mallard",
+      "pt": "Gerar Lapwing Mallard",
+      "es": "Generar Lapwing Mallard",
+      "tr": "Lapwing Mallard Çağır",
+      "ru": "Призвать Lapwing Mallard",
+      "id": "Munculkan Lapwing Mallard"
+     },
+     "body": {
+      "en": "Unlock: complete 5 Vehicle challenges.",
+      "pt": "Desbloqueio: complete 5 desafios de Veículos.",
+      "es": "Desbloqueo: completa 5 desafíos de Vehículos.",
+      "tr": "Kilit açma: 5 Araç meydan okumasını tamamla.",
+      "ru": "Открытие: выполните 5 задач в категории «Транспорт».",
+      "id": "Buka: selesaikan 5 tantangan Vehicle."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "LEFT, UP, RIGHT, DOWN, LEFT, UP, UP, UP"
     },
     {
      "id": "cheat-1a2a46f332",
@@ -1089,7 +1777,7 @@
       "id": "Buka: selesaikan 5 shopping challenge. Memunculkan mobil di lokasimu saat ini."
      },
      "platform": "all",
-     "confidence": 2,
+     "confidence": 6,
      "sources": [
       {
        "url": "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/",
@@ -1098,10 +1786,63 @@
       {
        "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
        "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      },
+      {
+       "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-cheats",
+       "title": "GTA 6 Cheat Codes for PS5 and Xbox Series X|S - GTA Boss"
+      },
+      {
+       "url": "https://www.rockpapershotgun.com/gta-6-cheats-list",
+       "title": "How to unlock all Cheat Codes in GTA 6 | Rock Paper Shotgun"
       }
      ],
      "added": "2026-11-19T15:21:28Z",
      "input": "LEFT, UP, RIGHT, DOWN, LEFT, LEFT, UP, LEFT"
+    },
+    {
+     "id": "cheat-ebea7c971e",
+     "title": {
+      "en": "Spawn Maibatsu Sanchez",
+      "pt": "Gerar Maibatsu Sanchez",
+      "es": "Generar Maibatsu Sanchez",
+      "tr": "Maibatsu Sanchez Çağır",
+      "ru": "Призвать Maibatsu Sanchez",
+      "id": "Munculkan Maibatsu Sanchez"
+     },
+     "body": {
+      "en": "Unlock: complete 5 Criminal challenges.",
+      "pt": "Desbloqueio: complete 5 desafios Criminais.",
+      "es": "Desbloqueo: completa 5 desafíos Criminales.",
+      "tr": "Kilit açma: 5 Suç meydan okumasını tamamla.",
+      "ru": "Открытие: выполните 5 задач в категории «Преступления».",
+      "id": "Buka: selesaikan 5 tantangan Criminal."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "LEFT, UP, RIGHT, DOWN, LEFT, LEFT, RIGHT, UP"
     },
     {
      "id": "cheat-356a23c0c6",
@@ -1122,7 +1863,7 @@
       "id": "Buka: temukan MTL Pumper di menu Progress."
      },
      "platform": "all",
-     "confidence": 2,
+     "confidence": 6,
      "sources": [
       {
        "url": "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/",
@@ -1131,10 +1872,359 @@
       {
        "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
        "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      },
+      {
+       "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-cheats",
+       "title": "GTA 6 Cheat Codes for PS5 and Xbox Series X|S - GTA Boss"
+      },
+      {
+       "url": "https://www.rockpapershotgun.com/gta-6-cheats-list",
+       "title": "How to unlock all Cheat Codes in GTA 6 | Rock Paper Shotgun"
       }
      ],
      "added": "2026-11-19T15:21:28Z",
      "input": "LEFT, UP, RIGHT, DOWN, LEFT, RIGHT, RIGHT, UP"
+    },
+    {
+     "id": "cheat-b32ac87317",
+     "title": {
+      "en": "Spawn Nagasaki Carbon RS",
+      "pt": "Gerar Nagasaki Carbon RS",
+      "es": "Generar Nagasaki Carbon RS",
+      "tr": "Nagasaki Carbon RS Çağır",
+      "ru": "Призвать Nagasaki Carbon RS",
+      "id": "Munculkan Nagasaki Carbon RS"
+     },
+     "body": {
+      "en": "Unlock: complete all Exploration challenges.",
+      "pt": "Desbloqueio: complete todos os desafios de Exploração.",
+      "es": "Desbloqueo: completa todos los desafíos de Exploración.",
+      "tr": "Kilit açma: tüm Keşif meydan okumalarını tamamla.",
+      "ru": "Открытие: выполните все задачи в категории «Исследование».",
+      "id": "Buka: selesaikan semua tantangan Exploration."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "LEFT, UP, RIGHT, DOWN, LEFT, LEFT, UP, UP"
+    },
+    {
+     "id": "cheat-99e253e3e0",
+     "title": {
+      "en": "Spawn Nagasaki Sea Sparrow",
+      "pt": "Gerar Nagasaki Sea Sparrow",
+      "es": "Generar Nagasaki Sea Sparrow",
+      "tr": "Nagasaki Sea Sparrow Çağır",
+      "ru": "Призвать Nagasaki Sea Sparrow",
+      "id": "Munculkan Nagasaki Sea Sparrow"
+     },
+     "body": {
+      "en": "Unlock: complete 5 Exploration challenges.",
+      "pt": "Desbloqueio: complete 5 desafios de Exploração.",
+      "es": "Desbloqueo: completa 5 desafíos de Exploración.",
+      "tr": "Kilit açma: 5 Keşif meydan okumasını tamamla.",
+      "ru": "Открытие: выполните 5 задач в категории «Исследование».",
+      "id": "Buka: selesaikan 5 tantangan Exploration."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "LEFT, UP, RIGHT, DOWN, LEFT, UP, UP, RIGHT"
+    },
+    {
+     "id": "cheat-83a845fb96",
+     "title": {
+      "en": "Spawn Progen Emerus",
+      "pt": "Gerar Progen Emerus",
+      "es": "Generar Progen Emerus",
+      "tr": "Progen Emerus Çağır",
+      "ru": "Призвать Progen Emerus",
+      "id": "Munculkan Progen Emerus"
+     },
+     "body": {
+      "en": "Unlock: complete all Vehicle challenges.",
+      "pt": "Desbloqueio: complete todos os desafios de Veículos.",
+      "es": "Desbloqueo: completa todos los desafíos de Vehículos.",
+      "tr": "Kilit açma: tüm Araç meydan okumalarını tamamla.",
+      "ru": "Открытие: выполните все задачи в категории «Транспорт».",
+      "id": "Buka: selesaikan semua tantangan Vehicle."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "LEFT, UP, RIGHT, DOWN, LEFT, RIGHT, UP, RIGHT"
+    },
+    {
+     "id": "cheat-8a88584d27",
+     "title": {
+      "en": "Spawn Speeder 700 GT",
+      "pt": "Gerar Speeder 700 GT",
+      "es": "Generar Speeder 700 GT",
+      "tr": "Speeder 700 GT Çağır",
+      "ru": "Призвать Speeder 700 GT",
+      "id": "Munculkan Speeder 700 GT"
+     },
+     "body": {
+      "en": "Unlock: complete 5 Combat challenges.",
+      "pt": "Desbloqueio: complete 5 desafios de Combate.",
+      "es": "Desbloqueo: completa 5 desafíos de Combate.",
+      "tr": "Kilit açma: 5 Çatışma meydan okumasını tamamla.",
+      "ru": "Открытие: выполните 5 задач в категории «Бой».",
+      "id": "Buka: selesaikan 5 tantangan Combat."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "LEFT, UP, RIGHT, DOWN, LEFT, DOWN, UP, UP"
+    },
+    {
+     "id": "cheat-df6dc44844",
+     "title": {
+      "en": "Spawn Truffade Thrax",
+      "pt": "Gerar Truffade Thrax",
+      "es": "Generar Truffade Thrax",
+      "tr": "Truffade Thrax Çağır",
+      "ru": "Призвать Truffade Thrax",
+      "id": "Munculkan Truffade Thrax"
+     },
+     "body": {
+      "en": "Unlock: complete all Shopping challenges.",
+      "pt": "Desbloqueio: complete todos os desafios de Compras.",
+      "es": "Desbloqueo: completa todos los desafíos de Compras.",
+      "tr": "Kilit açma: tüm Alışveriş meydan okumalarını tamamla.",
+      "ru": "Открытие: выполните все задачи в категории «Шопинг».",
+      "id": "Buka: selesaikan semua tantangan Shopping."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "LEFT, UP, RIGHT, DOWN, LEFT, RIGHT, UP, UP"
+    },
+    {
+     "id": "cheat-5555d0831b",
+     "title": {
+      "en": "Spawn Tuff BMX",
+      "pt": "Gerar Tuff BMX",
+      "es": "Generar Tuff BMX",
+      "tr": "Tuff BMX Çağır",
+      "ru": "Призвать Tuff BMX",
+      "id": "Munculkan Tuff BMX"
+     },
+     "body": {
+      "en": "Unlock: complete 5 Fitness challenges.",
+      "pt": "Desbloqueio: complete 5 desafios de Fitness.",
+      "es": "Desbloqueo: completa 5 desafíos de Fitness.",
+      "tr": "Kilit açma: 5 Fitness meydan okumasını tamamla.",
+      "ru": "Открытие: выполните 5 задач в категории «Фитнес».",
+      "id": "Buka: selesaikan 5 tantangan Fitness."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "LEFT, UP, RIGHT, DOWN, LEFT, LEFT, UP, RIGHT"
+    },
+    {
+     "id": "cheat-7740a6a767",
+     "title": {
+      "en": "Spawn Vapid Stanier G2 Taxi",
+      "pt": "Gerar Vapid Stanier G2 Taxi",
+      "es": "Generar Vapid Stanier G2 Taxi",
+      "tr": "Vapid Stanier G2 Taxi Çağır",
+      "ru": "Призвать Vapid Stanier G2 Taxi",
+      "id": "Munculkan Vapid Stanier G2 Taxi"
+     },
+     "body": {
+      "en": "Unlock: complete 5 Sports challenges.",
+      "pt": "Desbloqueio: complete 5 desafios de Esportes.",
+      "es": "Desbloqueo: completa 5 desafíos de Deportes.",
+      "tr": "Kilit açma: 5 Spor meydan okumasını tamamla.",
+      "ru": "Открытие: выполните 5 задач в категории «Спорт».",
+      "id": "Buka: selesaikan 5 tantangan Sports."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "LEFT, UP, RIGHT, DOWN, LEFT, RIGHT, RIGHT, LEFT"
+    },
+    {
+     "id": "cheat-c7ad975e17",
+     "title": {
+      "en": "Spawn Western Zombie Bobber",
+      "pt": "Gerar Western Zombie Bobber",
+      "es": "Generar Western Zombie Bobber",
+      "tr": "Western Zombie Bobber Çağır",
+      "ru": "Призвать Western Zombie Bobber",
+      "id": "Munculkan Western Zombie Bobber"
+     },
+     "body": {
+      "en": "Unlock: complete all Criminal challenges.",
+      "pt": "Desbloqueio: complete todos os desafios Criminais.",
+      "es": "Desbloqueo: completa todos los desafíos Criminales.",
+      "tr": "Kilit açma: tüm Suç meydan okumalarını tamamla.",
+      "ru": "Открытие: выполните все задачи в категории «Преступления».",
+      "id": "Buka: selesaikan semua tantangan Criminal."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "LEFT, UP, RIGHT, DOWN, LEFT, LEFT, UP, DOWN"
+    },
+    {
+     "id": "cheat-73a6b6ff69",
+     "title": {
+      "en": "Unlimited nitrous",
+      "pt": "Nitro ilimitado",
+      "es": "Nitro ilimitado",
+      "tr": "Sınırsız nitro",
+      "ru": "Неограниченный нитро",
+      "id": "Nitro tak terbatas"
+     },
+     "body": {
+      "en": "Unlock: complete 50 stunt jumps. Your vehicle never runs out of nitrous or fuel.",
+      "pt": "Desbloqueio: complete 50 saltos de manobra. Seu veículo nunca fica sem nitro ou combustível.",
+      "es": "Desbloqueo: completa 50 saltos acrobáticos. Tu vehículo nunca se queda sin nitro ni combustible.",
+      "tr": "Kilit açma: 50 hile zıplaması yap. Aracın nitrosu veya yakıtı asla bitmez.",
+      "ru": "Открытие: выполните 50 трюковых прыжков. Ваш транспорт никогда не расходует нитро или топливо.",
+      "id": "Buka: selesaikan 50 lompatan stunt. Kendaraanmu tidak pernah kehabisan nitro atau bahan bakar."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "RIGHT, DOWN, DOWN, RIGHT, DOWN, RIGHT, RIGHT, LEFT"
     },
     {
      "id": "cheat-dde560c452",
@@ -1155,7 +2245,7 @@
       "id": "Buka: bunuh 25 musuh dengan kendaraan. Tabrakan kendaraan melemparkan target."
      },
      "platform": "all",
-     "confidence": 2,
+     "confidence": 4,
      "sources": [
       {
        "url": "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/",
@@ -1164,10 +2254,52 @@
       {
        "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
        "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      },
+      {
+       "url": "https://www.rockpapershotgun.com/gta-6-cheats-list",
+       "title": "How to unlock all Cheat Codes in GTA 6 | Rock Paper Shotgun"
       }
      ],
      "added": "2026-11-19T15:21:28Z",
      "input": "DOWN, UP, LEFT, LEFT, RIGHT, DOWN, LEFT, UP, DOWN"
+    },
+    {
+     "id": "cheat-1f08ff8a09",
+     "title": {
+      "en": "Bubblegum filter",
+      "pt": "Filtro Bubblegum",
+      "es": "Filtro Bubblegum",
+      "tr": "Bubblegum filtresi",
+      "ru": "Фильтр Bubblegum",
+      "id": "Filter Bubblegum"
+     },
+     "body": {
+      "en": "⚠ Unverified: fan sites only, may not work. Unlock: find all 24 Vice City Flamingos collectible cards. Tints the world purple and yellow with sparkles.",
+      "pt": "⚠ Não verificado: só em sites de fãs, pode não funcionar. Desbloqueio: encontre todas as 24 cartas colecionáveis dos Flamingos de Vice City. Tinge o mundo de roxo e amarelo com brilhos.",
+      "es": "⚠ Sin verificar: solo en webs de fans, puede no funcionar. Desbloqueo: encuentra las 24 cartas coleccionables de los Flamingos de Vice City. Tiñe el mundo de morado y amarillo con destellos.",
+      "tr": "⚠ Doğrulanmadı: yalnızca hayran sitelerinde var, çalışmayabilir. Açma: Vice City Flamingos koleksiyon kartlarının tamamını (24) bul. Dünyayı mor ve sarıya boyar, parıltılar ekler.",
+      "ru": "⚠ Не проверен: есть только на фан-сайтах, может не сработать. Открытие: найдите все 24 коллекционные карты Vice City Flamingos. Окрашивает мир в фиолетовый и жёлтый с блёстками.",
+      "id": "⚠ Belum diverifikasi: hanya di situs fan, mungkin tidak berfungsi. Buka: temukan semua 24 kartu koleksi Vice City Flamingos. Mewarnai dunia dengan ungu dan kuning dengan kilau."
+     },
+     "platform": "all",
+     "confidence": 0,
+     "sources": [
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, DOWN, DOWN",
+     "unverified": true
     },
     {
      "id": "cheat-ae506372fb",
@@ -1188,7 +2320,7 @@
       "id": "Buka: temukan Martha's Vamos di menu Progress. Memenuhi dunia dengan asap keruh."
      },
      "platform": "all",
-     "confidence": 2,
+     "confidence": 6,
      "sources": [
       {
        "url": "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/",
@@ -1197,6 +2329,22 @@
       {
        "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
        "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      },
+      {
+       "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-cheats",
+       "title": "GTA 6 Cheat Codes for PS5 and Xbox Series X|S - GTA Boss"
+      },
+      {
+       "url": "https://www.rockpapershotgun.com/gta-6-cheats-list",
+       "title": "How to unlock all Cheat Codes in GTA 6 | Rock Paper Shotgun"
       }
      ],
      "added": "2026-11-19T15:21:28Z",
@@ -1221,7 +2369,7 @@
       "id": "Buka: selesaikan cerita utama. Beralih ke kondisi cuaca berikutnya."
      },
      "platform": "all",
-     "confidence": 3,
+     "confidence": 6,
      "sources": [
       {
        "url": "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/",
@@ -1234,6 +2382,18 @@
       {
        "url": "https://gtaboom.com/gta-6-cheats-9nd6",
        "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      },
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-cheats",
+       "title": "GTA 6 Cheat Codes for PS5 and Xbox Series X|S - GTA Boss"
+      },
+      {
+       "url": "https://www.rockpapershotgun.com/gta-6-cheats-list",
+       "title": "How to unlock all Cheat Codes in GTA 6 | Rock Paper Shotgun"
       }
      ],
      "added": "2026-11-20T18:31:58Z",
@@ -1258,7 +2418,7 @@
       "id": "Buka: hasilkan $500,000 dengan menjual kendaraan. Membuat dunia menjadi hitam dan terbalik."
      },
      "platform": "all",
-     "confidence": 2,
+     "confidence": 5,
      "sources": [
       {
        "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
@@ -1267,10 +2427,244 @@
       {
        "url": "https://www.rockpapershotgun.com/gta-6-cheats-list",
        "title": "How to unlock all Cheat Codes in GTA 6 | Rock Paper Shotgun"
+      },
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      },
+      {
+       "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-cheats",
+       "title": "GTA 6 Cheat Codes for PS5 and Xbox Series X|S - GTA Boss"
       }
      ],
      "added": "2026-11-23T00:07:01Z",
      "input": "DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, RIGHT, LEFT"
+    },
+    {
+     "id": "cheat-a35975a053",
+     "title": {
+      "en": "Exploding bottles",
+      "pt": "Garrafas explosivas",
+      "es": "Botellas explosivas",
+      "tr": "Patlayan şişeler",
+      "ru": "Взрывающиеся бутылки",
+      "id": "Botol meledak"
+     },
+     "body": {
+      "en": "Unlock: throw 100 Molotovs. Bottles explode when damaged.",
+      "pt": "Desbloqueio: arremesse 100 coquetéis Molotov. As garrafas explodem quando danificadas.",
+      "es": "Desbloqueo: lanza 100 cócteles Molotov. Las botellas explotan al recibir daño.",
+      "tr": "Açma: 100 Molotov fırlat. Şişeler hasar aldığında patlar.",
+      "ru": "Открытие: метните 100 коктейлей Молотова. Бутылки взрываются при получении урона.",
+      "id": "Buka: lempar 100 Molotov. Botol meledak saat rusak."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "DOWN, UP, LEFT, LEFT, RIGHT, DOWN, DOWN, UP, LEFT"
+    },
+    {
+     "id": "cheat-2e4c383636",
+     "title": {
+      "en": "Fast Forward filter",
+      "pt": "Filtro Avanço Rápido",
+      "es": "Filtro Avance rápido",
+      "tr": "Hızlı ileri sarma filtresi",
+      "ru": "Фильтр «Перемотка»",
+      "id": "Filter Maju Cepat"
+     },
+     "body": {
+      "en": "Unlock: complete 50 meditations. Adds motion blur and makes clouds move faster.",
+      "pt": "Desbloqueio: complete 50 meditações. Adiciona desfoque de movimento e acelera as nuvens.",
+      "es": "Desbloqueo: completa 50 meditaciones. Añade desenfoque de movimiento y acelera las nubes.",
+      "tr": "Açma: 50 meditasyonu tamamla. Hareket bulanıklığı ekler ve bulutları hızlandırır.",
+      "ru": "Открытие: выполните 50 медитаций. Добавляет размытие движения и ускоряет облака.",
+      "id": "Buka: selesaikan 50 meditasi. Menambahkan blur gerak dan membuat awan bergerak lebih cepat."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, DOWN, LEFT"
+    },
+    {
+     "id": "cheat-055ea778c9",
+     "title": {
+      "en": "Fisheye filter",
+      "pt": "Filtro Olho de peixe",
+      "es": "Filtro Ojo de pez",
+      "tr": "Balıkgözü filtresi",
+      "ru": "Фильтр «Рыбий глаз»",
+      "id": "Filter Fisheye"
+     },
+     "body": {
+      "en": "Unlock: catch 100 fish. Applies a fisheye lens effect to the view.",
+      "pt": "Desbloqueio: pesque 100 peixes. Aplica efeito de lente olho de peixe à visão.",
+      "es": "Desbloqueo: pesca 100 peces. Aplica un efecto de lente de ojo de pez a la vista.",
+      "tr": "Açma: 100 balık yakala. Görüntüye balıkgözü lens efekti uygular.",
+      "ru": "Открытие: поймайте 100 рыб. Применяет эффект объектива «рыбий глаз» к обзору.",
+      "id": "Buka: tangkap 100 ikan. Memberi efek lensa fisheye pada tampilan."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, LEFT, UP"
+    },
+    {
+     "id": "cheat-e8046090f4",
+     "title": {
+      "en": "Golden Hour filter",
+      "pt": "Filtro Hora Dourada",
+      "es": "Filtro Hora dorada",
+      "tr": "Altın saat filtresi",
+      "ru": "Фильтр «Золотой час»",
+      "id": "Filter Golden Hour"
+     },
+     "body": {
+      "en": "Unlock: spend 4 hours holding hands. Golden tint with a widescreen aspect ratio.",
+      "pt": "Desbloqueio: passe 4 horas de mãos dadas. Tom dourado com proporção widescreen.",
+      "es": "Desbloqueo: pasa 4 horas cogido de la mano. Tono dorado con formato panorámico.",
+      "tr": "Açma: 4 saat el ele tutuşarak geçir. Altın rengi tonu ve geniş ekran oranı.",
+      "ru": "Открытие: проведите 4 часа, держась за руки. Золотистый оттенок и широкоформатное соотношение сторон.",
+      "id": "Buka: habiskan 4 jam bergandengan tangan. Warna keemasan dengan rasio layar lebar."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, UP, UP"
+    },
+    {
+     "id": "cheat-a2081739f6",
+     "title": {
+      "en": "Hellscape filter",
+      "pt": "Filtro Paisagem infernal",
+      "es": "Filtro Paisaje infernal",
+      "tr": "Cehennem manzarası filtresi",
+      "ru": "Фильтр «Ад»",
+      "id": "Filter Neraka"
+     },
+     "body": {
+      "en": "Unlock: steal 100 cop vehicles. Turns the world red and orange with a heat haze.",
+      "pt": "Desbloqueio: roube 100 veículos da polícia. Tinge o mundo de vermelho e laranja com distorção de calor.",
+      "es": "Desbloqueo: roba 100 vehículos policiales. Tiñe el mundo de rojo y naranja con neblina de calor.",
+      "tr": "Açma: 100 polis aracı çal. Dünyayı kırmızı ve turuncuya boyar, sıcaklık titremesi ekler.",
+      "ru": "Открытие: угоните 100 полицейских машин. Окрашивает мир в красный и оранжевый, с эффектом марева.",
+      "id": "Buka: curi 100 kendaraan polisi. Mewarnai dunia dengan merah dan oranye dengan kabut panas."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, LEFT, LEFT"
+    },
+    {
+     "id": "cheat-3bc8be6cf3",
+     "title": {
+      "en": "Migraine filter",
+      "pt": "Filtro Enxaqueca",
+      "es": "Filtro Migraña",
+      "tr": "Migren filtresi",
+      "ru": "Фильтр «Мигрень»",
+      "id": "Filter Migrain"
+     },
+     "body": {
+      "en": "Unlock: survive 6 minutes with a 6-star wanted level. Blurs and distorts the screen.",
+      "pt": "Desbloqueio: sobreviva 6 minutos com nível de procurado de 6 estrelas. Desfoca e distorce a tela.",
+      "es": "Desbloqueo: sobrevive 6 minutos con nivel de búsqueda de 6 estrellas. Desenfoca y distorsiona la pantalla.",
+      "tr": "Açma: 6 yıldızlı arama seviyesiyle 6 dakika hayatta kal. Ekranı bulanıklaştırır ve bozar.",
+      "ru": "Открытие: продержитесь 6 минут при 6 звёздах розыска. Размывает и искажает экран.",
+      "id": "Buka: bertahan 6 menit dengan tingkat buronan 6 bintang. Mengaburkan dan mendistorsi layar."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, DOWN, UP"
     },
     {
      "id": "cheat-972c963536",
@@ -1291,7 +2685,7 @@
       "id": "Buka: temukan 10 Jam koleksi."
      },
      "platform": "all",
-     "confidence": 2,
+     "confidence": 3,
      "sources": [
       {
        "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
@@ -1300,10 +2694,88 @@
       {
        "url": "https://www.gtaboom.com/gta-6-cheats-9nd6",
        "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      },
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
       }
      ],
      "added": "2026-11-24T00:07:01Z",
      "input": "DOWN, RIGHT, UP, DOWN, RIGHT, UP, UP"
+    },
+    {
+     "id": "cheat-959964dc54",
+     "title": {
+      "en": "Neon Jungle filter",
+      "pt": "Filtro Neon Jungle",
+      "es": "Filtro Neon Jungle",
+      "tr": "Neon Jungle filtresi",
+      "ru": "Фильтр «Neon Jungle»",
+      "id": "Filter Neon Jungle"
+     },
+     "body": {
+      "en": "Unlock: discover all 16 Girlypop Vehicles. Adds neon highlights to the world.",
+      "pt": "Desbloqueio: descubra todos os 16 Girlypop Vehicles. Adiciona destaques neon ao mundo.",
+      "es": "Desbloqueo: descubre los 16 Girlypop Vehicles. Añade destellos de neón al mundo.",
+      "tr": "Açma: 16 Girlypop Vehicles'ın tamamını keşfet. Dünyaya neon vurgular ekler.",
+      "ru": "Открытие: найдите все 16 Girlypop Vehicles. Добавляет неоновую подсветку миру.",
+      "id": "Buka: temukan semua 16 Girlypop Vehicles. Menambahkan sorotan neon ke dunia."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, UP, LEFT"
+    },
+    {
+     "id": "cheat-fbbc235493",
+     "title": {
+      "en": "Pause time of day",
+      "pt": "Pausar hora do dia",
+      "es": "Pausar hora del día",
+      "tr": "Gün saatini durdur",
+      "ru": "Остановить время суток",
+      "id": "Jeda waktu harian"
+     },
+     "body": {
+      "en": "Unlock: find 20 collectible watches. Freezes the in-game clock.",
+      "pt": "Desbloqueio: encontre 20 relógios colecionáveis. Congela o relógio do jogo.",
+      "es": "Desbloqueo: encuentra 20 relojes coleccionables. Congela el reloj del juego.",
+      "tr": "Açma: 20 koleksiyon saati bul. Oyun saatini dondurur.",
+      "ru": "Открытие: найдите 20 коллекционных часов. Замораживает игровые часы.",
+      "id": "Buka: temukan 20 jam tangan koleksi. Membekukan jam dalam game."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "DOWN, RIGHT, UP, DOWN, RIGHT, UP, LEFT"
     },
     {
      "id": "cheat-12f59fbd23",
@@ -1324,7 +2796,7 @@
       "id": "Buka: selesaikan 25 operasi geng bersama partnermu."
      },
      "platform": "all",
-     "confidence": 2,
+     "confidence": 3,
      "sources": [
       {
        "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
@@ -1333,10 +2805,88 @@
       {
        "url": "https://www.gtaboom.com/gta-6-cheats-9nd6",
        "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      },
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
       }
      ],
      "added": "2026-11-24T00:07:01Z",
      "input": "DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, UP, DOWN"
+    },
+    {
+     "id": "cheat-716759fea9",
+     "title": {
+      "en": "Pixel Art filter",
+      "pt": "Filtro Arte pixelizada",
+      "es": "Filtro Arte pixelado",
+      "tr": "Piksel sanatı filtresi",
+      "ru": "Фильтр «Пиксель-арт»",
+      "id": "Filter Pixel Art"
+     },
+     "body": {
+      "en": "Unlock: make $250,000 selling collectibles. Gives the screen a pixelated look.",
+      "pt": "Desbloqueio: ganhe $250,000 vendendo colecionáveis. Dá à tela um visual pixelizado.",
+      "es": "Desbloqueo: gana $250,000 vendiendo coleccionables. Da a la pantalla un aspecto pixelado.",
+      "tr": "Açma: koleksiyon eşyası satarak $250,000 kazan. Ekrana pikselli bir görünüm verir.",
+      "ru": "Открытие: заработайте $250,000, продавая коллекционные предметы. Придаёт экрану пиксельный вид.",
+      "id": "Buka: hasilkan $250,000 dengan menjual koleksi. Memberi layar tampilan pixel."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, LEFT, DOWN"
+    },
+    {
+     "id": "cheat-89acdbfa04",
+     "title": {
+      "en": "Powdered Sugar filter",
+      "pt": "Filtro Açúcar de confeiteiro",
+      "es": "Filtro Azúcar glas",
+      "tr": "Pudra şeker filtresi",
+      "ru": "Фильтр «Сахарная пудра»",
+      "id": "Filter Gula Bubuk"
+     },
+     "body": {
+      "en": "Unlock: scan all space debris with WAiNK. Turns the world white with sparkling highlights.",
+      "pt": "Desbloqueio: escaneie todos os detritos espaciais com WAiNK. Deixa o mundo branco com destaques brilhantes.",
+      "es": "Desbloqueo: escanea toda la basura espacial con WAiNK. Tiñe el mundo de blanco con destellos brillantes.",
+      "tr": "Açma: WAiNK ile tüm uzay enkazını tara. Dünyayı beyaza boyar, parlayan vurgular ekler.",
+      "ru": "Открытие: отсканируйте весь космический мусор с помощью WAiNK. Окрашивает мир в белый с блестящими бликами.",
+      "id": "Buka: pindai semua puing antariksa dengan WAiNK. Mewarnai dunia putih dengan sorotan berkilau."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, UP, RIGHT"
     },
     {
      "id": "cheat-ea7e27e976",
@@ -1357,7 +2907,7 @@
       "id": "Buka: hilangkan wanted level 3 bintang 25 kali. Menaikkan tingkat heat di seluruh peta."
      },
      "platform": "all",
-     "confidence": 2,
+     "confidence": 6,
      "sources": [
       {
        "url": "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/",
@@ -1366,6 +2916,22 @@
       {
        "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
        "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      },
+      {
+       "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-cheats",
+       "title": "GTA 6 Cheat Codes for PS5 and Xbox Series X|S - GTA Boss"
+      },
+      {
+       "url": "https://www.rockpapershotgun.com/gta-6-cheats-list",
+       "title": "How to unlock all Cheat Codes in GTA 6 | Rock Paper Shotgun"
       }
      ],
      "added": "2026-11-19T15:21:28Z",
@@ -1390,7 +2956,7 @@
       "id": "Buka: selesaikan 50 aktivitas bersama partnermu. Memberi tampilan gaya VHS."
      },
      "platform": "all",
-     "confidence": 3,
+     "confidence": 4,
      "sources": [
       {
        "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
@@ -1403,10 +2969,51 @@
       {
        "url": "https://www.gtaboss.gg/gta-cheat-codes/gta-6",
        "title": "GTA 6 Cheat Codes for PS5 and Xbox Series X|S - GTA Boss"
+      },
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
       }
      ],
      "added": "2026-11-24T00:07:01Z",
      "input": "DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, RIGHT, DOWN"
+    },
+    {
+     "id": "cheat-d0566cb15f",
+     "title": {
+      "en": "Yesteryear filter",
+      "pt": "Filtro Yesteryear",
+      "es": "Filtro Yesteryear",
+      "tr": "Yesteryear filtresi",
+      "ru": "Фильтр Yesteryear",
+      "id": "Filter Yesteryear"
+     },
+     "body": {
+      "en": "Makes the game look like an old black-and-white CRT TV.",
+      "pt": "Faz o jogo parecer uma antiga TV CRT em preto e branco.",
+      "es": "Hace que el juego parezca un antiguo televisor CRT en blanco y negro.",
+      "tr": "Oyunu eski siyah-beyaz CRT televizyon gibi gösterir.",
+      "ru": "Делает игру похожей на старый черно-белый ЭЛТ-телевизор.",
+      "id": "Membuat game terlihat seperti TV CRT hitam-putih lama."
+     },
+     "platform": "all",
+     "confidence": 3,
+     "sources": [
+      {
+       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-28T23:22:41Z",
+     "input": "DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, RIGHT, UP"
     },
     {
      "id": "cheat-63fddf4c38",
@@ -1427,7 +3034,7 @@
       "id": "Buka: habiskan 8 jam bersama partnermu. Menerapkan filter cerah dengan aspect ratio sempit."
      },
      "platform": "all",
-     "confidence": 2,
+     "confidence": 6,
      "sources": [
       {
        "url": "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/",
@@ -1436,6 +3043,22 @@
       {
        "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
        "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      },
+      {
+       "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-cheats",
+       "title": "GTA 6 Cheat Codes for PS5 and Xbox Series X|S - GTA Boss"
+      },
+      {
+       "url": "https://www.rockpapershotgun.com/gta-6-cheats-list",
+       "title": "How to unlock all Cheat Codes in GTA 6 | Rock Paper Shotgun"
       }
      ],
      "added": "2026-11-19T15:21:28Z",
@@ -1460,7 +3083,7 @@
       "id": "Buka: rampok 50 toko bersama partnermu. Menerapkan filter TV CRT berwarna."
      },
      "platform": "all",
-     "confidence": 2,
+     "confidence": 6,
      "sources": [
       {
        "url": "https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/",
@@ -1469,6 +3092,22 @@
       {
        "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
        "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
+      },
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      },
+      {
+       "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-cheats",
+       "title": "GTA 6 Cheat Codes for PS5 and Xbox Series X|S - GTA Boss"
+      },
+      {
+       "url": "https://www.rockpapershotgun.com/gta-6-cheats-list",
+       "title": "How to unlock all Cheat Codes in GTA 6 | Rock Paper Shotgun"
       }
      ],
      "added": "2026-11-19T15:21:28Z",
