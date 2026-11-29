@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-29T00:07:01Z",
+ "updated": "2026-11-29T00:40:01Z",
  "sections": [
   {
    "id": "news",
@@ -1646,43 +1646,6 @@
      ],
      "added": "2026-11-19T15:21:28Z",
      "input": "LEFT, UP, RIGHT, DOWN, LEFT, RIGHT, RIGHT, DOWN"
-    },
-    {
-     "id": "cheat-dd4afb8be8",
-     "title": {
-      "en": "Spawn Inflatable Flamingo",
-      "pt": "Gerar Flamingo Inflável",
-      "es": "Generar Flamenco Hinchable",
-      "tr": "Şişme Flamingo Çağır",
-      "ru": "Призвать Inflatable Flamingo",
-      "id": "Munculkan Inflatable Flamingo"
-     },
-     "body": {
-      "en": "Unlock: destroy 50 cocaine flamingos.",
-      "pt": "Desbloqueio: destrua 50 flamingos de cocaína.",
-      "es": "Desbloqueo: destruye 50 flamencos de cocaína.",
-      "tr": "Kilit açma: 50 kokain flamingosunu yok et.",
-      "ru": "Открытие: уничтожьте 50 кокаиновых фламинго.",
-      "id": "Buka: hancurkan 50 flamingo kokain."
-     },
-     "platform": "all",
-     "confidence": 3,
-     "sources": [
-      {
-       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
-       "title": "All GTA 6 cheats and how to unlock them for PS5 and Xbox | GamesRadar+"
-      },
-      {
-       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
-       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
-      },
-      {
-       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
-       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
-      }
-     ],
-     "added": "2026-11-28T23:22:41Z",
-     "input": "LEFT, UP, RIGHT, DOWN, LEFT, DOWN, UP, DOWN"
     },
     {
      "id": "cheat-3396ee6f32",
