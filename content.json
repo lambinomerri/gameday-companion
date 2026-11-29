@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-29T00:40:01Z",
+ "updated": "2026-11-29T02:07:29Z",
  "sections": [
   {
    "id": "news",
@@ -1375,6 +1375,40 @@
      ],
      "added": "2026-11-19T15:21:28Z",
      "input": "DOWN, UP, RIGHT, DOWN, LEFT, LEFT, UP, DOWN, DOWN, UP"
+    },
+    {
+     "id": "cheat-d97194eee9",
+     "title": {
+      "en": "Repair vehicle",
+      "pt": "Consertar veículo",
+      "es": "Reparar vehículo",
+      "tr": "Aracı onar",
+      "ru": "Починить транспорт",
+      "id": "Perbaiki kendaraan"
+     },
+     "body": {
+      "en": "⚠ Unverified: fan sites only, may not work. Fully restores the vehicle you're driving to full condition.",
+      "pt": "⚠ Não verificado: só em sites de fãs, pode não funcionar. Restaura totalmente o veículo que você está dirigindo para a condição máxima.",
+      "es": "⚠ Sin verificar: solo en webs de fans, puede no funcionar. Restaura completamente el vehículo que estás conduciendo a su estado óptimo.",
+      "tr": "⚠ Doğrulanmadı: yalnızca hayran sitelerinde var, çalışmayabilir. Kullandığın aracı tamamen tam hasarsız duruma getirir.",
+      "ru": "⚠ Не проверен: есть только на фан-сайтах, может не сработать. Полностью восстанавливает транспортное средство, которым вы управляете, до исправного состояния.",
+      "id": "⚠ Belum diverifikasi: hanya di situs fan, mungkin tidak berfungsi. Memulihkan sepenuhnya kendaraan yang sedang kamu kendarai ke kondisi penuh."
+     },
+     "platform": "all",
+     "confidence": 0,
+     "sources": [
+      {
+       "url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+       "title": "GTA 6 Cheats PS5: Cheat Codes Guide for PlayStation 5"
+      },
+      {
+       "url": "https://gtaboom.com/gta-6-cheats-9nd6",
+       "title": "GTA 6 Cheats & Codes for PS5 and Xbox | GTA BOOM"
+      }
+     ],
+     "added": "2026-11-29T02:07:29Z",
+     "input": "RIGHT, DOWN, DOWN, RIGHT, DOWN, RIGHT, RIGHT, DOWN",
+     "unverified": true
     },
     {
      "id": "cheat-91887ea89a",
